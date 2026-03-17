@@ -1,0 +1,17 @@
+[theme]
+# TUKCU Official Blue
+primaryColor = "#004B87"
+
+# Background colors
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+
+# Text and Font
+textColor = "#262730"
+font = "sans serif"
+
+[server]
+# This helps the app run smoothly on the web
+headless = true
+enableCORS = false
+enableXsrfProtection = false
